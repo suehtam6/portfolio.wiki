@@ -24,12 +24,12 @@
 ---
 
 ## Objetivo
-- Desenvolver uma landpage com informações sobre mim
+- Desenvolver uma landing page com informações sobre mim
 
 ---
 
 ## Justificativa do Projeto
-* Projeto será criado para servir de portifólio para utilizar em entrevista de emprego 
+* Projeto será criado para servir de portfólio para utilizar em entrevista de emprego 
 
 ---
 
@@ -76,21 +76,30 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ---
 
+## Stakeholders
+- Desenvolvedor: Matheus Lucas
+- Patrocinador: Yuri Komuta da Silva
+- Usuários finais: Recrutadores e empresas
+
+---
+
 ## Escopo técnico
 * Desenvolvimento do projeto utilizando as tecnologias HTML5 e CSS3;
-* Desenvolvimento do projeto utilizando a linguagem de javaScript;
+* Desenvolvimento do projeto utilizando a linguagem de JavaScript;
 * Controle de versão: Git/GitHub.
 
 ---
 
 ## Restrições
-- Nada além dos requisitos serão adicionados;
+- O projeto será desenvolvido apenas com HTML, CSS e JavaScript.
+- Não haverá implementação de backend.
+- O escopo será limitado aos requisitos definidos inicialmente.
 
 ---
 
 ## Entregáveis
 
-| <center>Item</center> | <center>Componentes</center> | <center>Descrição</center> |
+| Item | Componentes | Descrição |
 | :--: | :--------- | :-------- |
 | Documentação |1. Documento de Arquitetura<br> 2. Documentos diversos<br> 3. Protótipos |  1. Arquitetura que será desenvolvido o software<br> 2. Documentos que auxiliarão no entendimento por parte do público externo no projeto<br> 3. Protótipos de baixa fidelidade |
 
@@ -98,10 +107,13 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ## Marcos
 
-| <center>Marco</center> | <center>Previsão</center> |
-| :--: | :--------- |
+| Marco | Previsão |
+|------|---------|
+| Início do projeto | 07/04/2026 |
 | Documentação | 07/04/2026 |
 | Protótipo | 10/04/2026 |
+| Desenvolvimento | 15/04/2026 |
+| Finalização | 20/04/2026 |
 
 ---
 
@@ -116,7 +128,7 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ### Risco de Recursos
 * Pode ocorrer do desenvolvedor acabar ficando ausente por questões de saúde.
-* Plano B...(Pensando)
+* Plano B: Reorganizar cronograma ou reduzir escopo do projeto temporariamente.
 
 ---
 
