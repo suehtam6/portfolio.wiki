@@ -1,0 +1,130 @@
+# Termo de Abertura de Projeto
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Autor</th>
+      <th>Descrição</th>
+      <th>Versão</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>07/04/2026</td>
+      <td>Matheus Lucas (<a target="blank" href="https://github.com/suehtam6">suehtam6</a>)</td>
+      <td>Criação documento no github</td>
+      <td>
+      1.0  
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+# Objetivo
+- Desenvolver uma landpage com informações sobre mim
+
+---
+
+# Justificativa do Projeto
+* Projeto será criado para servir de portifólio para utilizar em entrevista de emprego 
+
+---
+
+# Descrição do Projeto e principais requisitos
+
+ * Req 01 - Header (Nome, Welcome, Job, Descrição Rápida)
+ * Req 02 - Secção 1 - Stacks Técnicas / Habilidades
+ * Req 03 - Secção 2 - Projetos (Sites, APIs)
+ * Req 04 - Secção 3 - Experiências Profissionais, Cursos Extracurriculares, Formação
+ * Req 05 - Footer - Contato (e-mail e celular)
+
+---
+
+# Equipe do Projeto
+<table>
+  <thead>
+    <tr>
+      <th>Nome</th>
+      <th>Responsabilidade</th>
+      <th>Nivel de Autoridade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Matheus Lucas(<a target="blank" href="https://github.com/suehtam6">suehtam6</a>)</td>
+      <td>Desenvolvedor</td>
+      <td>
+      full-stack 
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+---
+
+# Gerente de Projeto
+* Matheus Lucas (<a target="blank" href="https://github.com/suehtam6">suehtam6</a>)
+
+---
+
+# Patrocinador
+Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
+
+---
+
+# Escopo técnico
+* Desenvolvimento do projeto utilizando as tecnologias HTML5 e CSS3;
+* Desenvolvimento do projeto utilizando a linguagem de javaScript;
+* Controle de versão: Git/GitHub.
+
+---
+
+# Restrições
+- Nada além dos requisitos serão adicionados;
+
+---
+
+# Entregáveis
+
+| <center>Item</center> | <center>Componentes</center> | <center>Descrição</center> |
+| :--: | :--------- | :-------- |
+| Documentação |1. Documento de Arquitetura<br> 2. Documentos diversos<br> 3. Protótipos |  1. Arquitetura que será desenvolvido o software<br> 2. Documentos que auxiliarão no entendimento por parte do público externo no projeto<br> 3. Protótipos de baixa fidelidade |
+
+---
+
+# Marcos
+
+| <center>Marco</center> | <center>Previsão</center> |
+| :--: | :--------- |
+| Documentação | 07/04/2026 |
+| Protótipo | 10/04/2026 |
+
+---
+
+# Riscos
+### Risco Técnico
+* Alguma tecnologia pode acabar dando algum erro no meio do caminho.
+* Plano B: Ter alguma segunda tecnologia em mente.
+
+### Risco de Prazo
+* Atrasos por causa de alguns obstáculos não esperados.
+* Plano B: Um prazo estendido em 20% do que for previsto.
+
+### Risco de Recursos
+* Pode ocorrer do desenvolvedor acabar ficando ausente por questões de saúde.
+* Plano B...(Pensando)
+
+---
+
+# Fluxo de Caixa do Projeto
+
+* Horas do projeto : 40 horas
+* Valor da hora : R$ 30,00
+* Valor total : R$1.200,00
+* Valor de contingência : R$120,00
+
+---
