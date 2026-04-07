@@ -23,17 +23,17 @@
 
 ---
 
-# Objetivo
+## Objetivo
 - Desenvolver uma landpage com informações sobre mim
 
 ---
 
-# Justificativa do Projeto
+## Justificativa do Projeto
 * Projeto será criado para servir de portifólio para utilizar em entrevista de emprego 
 
 ---
 
-# Descrição do Projeto e principais requisitos
+## Descrição do Projeto e principais requisitos
 
  * Req 01 - Header (Nome, Welcome, Job, Descrição Rápida)
  * Req 02 - Secção 1 - Stacks Técnicas / Habilidades
@@ -43,7 +43,7 @@
 
 ---
 
-# Equipe do Projeto
+## Equipe do Projeto
 <table>
   <thead>
     <tr>
@@ -66,29 +66,29 @@
 
 ---
 
-# Gerente de Projeto
+## Gerente de Projeto
 * Matheus Lucas (<a target="blank" href="https://github.com/suehtam6">suehtam6</a>)
 
 ---
 
-# Patrocinador
+## Patrocinador
 Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
 
 ---
 
-# Escopo técnico
+## Escopo técnico
 * Desenvolvimento do projeto utilizando as tecnologias HTML5 e CSS3;
 * Desenvolvimento do projeto utilizando a linguagem de javaScript;
 * Controle de versão: Git/GitHub.
 
 ---
 
-# Restrições
+## Restrições
 - Nada além dos requisitos serão adicionados;
 
 ---
 
-# Entregáveis
+## Entregáveis
 
 | <center>Item</center> | <center>Componentes</center> | <center>Descrição</center> |
 | :--: | :--------- | :-------- |
@@ -96,7 +96,7 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ---
 
-# Marcos
+## Marcos
 
 | <center>Marco</center> | <center>Previsão</center> |
 | :--: | :--------- |
@@ -105,7 +105,7 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ---
 
-# Riscos
+## Riscos
 ### Risco Técnico
 * Alguma tecnologia pode acabar dando algum erro no meio do caminho.
 * Plano B: Ter alguma segunda tecnologia em mente.
@@ -120,7 +120,7 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ---
 
-# Fluxo de Caixa do Projeto
+## Fluxo de Caixa do Projeto
 
 * Horas do projeto : 40 horas
 * Valor da hora : R$ 30,00
