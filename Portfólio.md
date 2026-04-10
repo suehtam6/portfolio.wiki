@@ -18,6 +18,14 @@
       1.0  
       </td>
     </tr>
+    <tr>
+      <td>07/04/2026</td>
+      <td>Matheus Lucas (<a target="blank" href="https://github.com/suehtam6">suehtam6</a>)</td>
+      <td>Criação do Milestone</td>
+      <td>
+      2.0  
+      </td>
+    </tr>
   </tbody>
 </table>
 
