@@ -32,13 +32,24 @@
 ---
 
 ## Objetivo
-- Desenvolver uma landing page com informações sobre mim
+### Desenvolver um portfólio profissional que mostre os seguintes itens:
+- Descrição Rápida
+- Projetos(APIs e sites)
+- Habilidades
+- Formações
+- Contatos
 
 ---
 
 ## Justificativa do Projeto
-Projeto será criado para apresentar minhas habilidades, experiencias, contatos e até mesmo falar sobre mim.
-Assim todos que entrarem em meu portfólio poderão me conhecer melhor.
+- Portfólio foi criado com a justificativa de mostrar minhas habilidades, projetos, formações, e contatos de acordo com o tempo que desenvolvo(2025). 
+
+Critério de sucesso:
+- Publicado no GitHub Pages
+- Código Bem organizado
+- Estrutura completa
+- Informação bem intuitiva
+
 
 
 ---
