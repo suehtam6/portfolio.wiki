@@ -111,9 +111,8 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 |------|---------|
 | Início do projeto | 07/04/2026 |
 | Documentação | 07/04/2026 |
-| Protótipo | 10/04/2026 |
-| Desenvolvimento | 15/04/2026 |
-| Finalização | 20/04/2026 |
+| Desenvolvimento | 09/04/2026 |
+| Finalização | 14/04/2026 |
 
 ---
 
