@@ -37,7 +37,9 @@
 ---
 
 ## Justificativa do Projeto
-* Projeto será criado para servir de portfólio para utilizar em entrevista de emprego 
+Projeto será criado para apresentar minhas habilidades, experiencias, contatos e até mesmo falar sobre mim.
+Assim todos que entrarem em meu portfólio poderão me conhecer melhor.
+
 
 ---
 
@@ -80,13 +82,13 @@
 ---
 
 ## Patrocinador
-Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
+Yuri Da Silva Komuta (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
 
 ---
 
 ## Stakeholders
 - Desenvolvedor: Matheus Lucas
-- Patrocinador: Yuri Komuta da Silva
+- Patrocinador: Yuri Da Silva Komuta
 - Usuários finais: Recrutadores e empresas
 
 ---
@@ -142,9 +144,9 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ## Fluxo de Caixa do Projeto
 
-* Horas do projeto : 40 horas
+* Horas do projeto : 20 horas
 * Valor da hora : R$ 30,00
-* Valor total : R$1.200,00
-* Valor de contingência : R$120,00
+* Valor total : R$600,00
+* Valor de contingência : R$60,00
 
 ---
