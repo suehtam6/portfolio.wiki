@@ -110,6 +110,7 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 | Item | Componentes | Descrição |
 | :--: | :--------- | :-------- |
 | Documentação |1. Documento de Arquitetura<br> 2. Documentos diversos<br> 3. Protótipos |  1. Arquitetura que será desenvolvido o software<br> 2. Documentos que auxiliarão no entendimento por parte do público externo no projeto<br> 3. Protótipos de baixa fidelidade |
+| Desenvolvimento | 1. Header<br> 2. Secção 1<br> 3. Secção 2<br> 4. Secção 3<br> 5. Footer | 1. Nome , Welcome, Job, Descrição<br> 2. Stacks Técnicas<Br> 3. Projetos(Sites e APIs)<br> 4. Experiências Profissionais, Cursos Extracurriculares, Formação<br> 5. Contatos |
 
 ---
 
