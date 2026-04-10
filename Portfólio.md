@@ -19,7 +19,7 @@
       </td>
     </tr>
     <tr>
-      <td>07/04/2026</td>
+      <td>10/04/2026</td>
       <td>Matheus Lucas (<a target="blank" href="https://github.com/suehtam6">suehtam6</a>)</td>
       <td>Criação do Milestone</td>
       <td>
